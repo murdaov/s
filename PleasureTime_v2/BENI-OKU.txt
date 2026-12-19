@@ -1,3 +1,0 @@
-1) github.com'da yeni repo ac
-2) Bu zip'i cikar, ICINDEKI HER SEYI (gizli .github klasoru dahil) repo'ya yukle
-3) Actions sekmesinde yesil tik cikinca Artifacts > PleasureTime-APK indir
